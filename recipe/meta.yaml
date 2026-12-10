@@ -1,18 +1,18 @@
 {% set name = "pygmc" %}
-{% set version = "0.14.1" %}
+{% set version = "0.16.0" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/pygmc-{{ version }}.tar.gz
-  sha256: 27b78cd1f23e9475874e6f5096910437e38ed50894e164e2ef3d529eba6b4a05
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/pygmc-{{ version }}.tar.gz
+  sha256: a8b6aad15df270e1103e4547eacb498fea10fc1e6c516dd19ffd0dc60f042fe6
 
 build:
   noarch: python
   script: {{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
-  number: 1
+  number: 0
 
 requirements:
   host:
