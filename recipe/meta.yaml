@@ -1,5 +1,5 @@
 {% set name = "pygmc" %}
-{% set version = "0.15.0" %}
+{% set version = "0.16.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/pygmc-{{ version }}.tar.gz
-  sha256: a2be70765be6a2aee5ac0bbed8586dff7d76a4191f514cb7b726d96fead834f9
+  sha256: a8b6aad15df270e1103e4547eacb498fea10fc1e6c516dd19ffd0dc60f042fe6
 
 build:
   noarch: python
